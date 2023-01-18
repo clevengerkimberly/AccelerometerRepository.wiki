@@ -1,5 +1,4 @@
-Find a Model
-See the [full list]()
+See the [full list](https://github.com/clevengerkimberly/AccelerometerRepository/wiki/Full-List)
 
 
 # By Population
