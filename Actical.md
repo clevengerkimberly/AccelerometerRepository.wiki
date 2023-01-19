@@ -1,3 +1,3 @@
-* [Crouter, 2007](https://sites.google.com/d/1C8pFc40SyfX-bk-Gf2GenGbx92DJXg6Q/p/1fu8fyNiY_2VNIye9OtCxntdXBE3z_KHZ/edit)- a 2-regression model for hip-worn Actical counts in adults
-* [Crouter, 2011](https://sites.google.com/d/1C8pFc40SyfX-bk-Gf2GenGbx92DJXg6Q/p/12E2yAMY3rNb0lbQH20JmZVYL1Z-PCc-D/edit)- an updated 2-regression model for hip-worn Actical counts in adults
-* [Heil, 2006](https://sites.google.com/d/1C8pFc40SyfX-bk-Gf2GenGbx92DJXg6Q/p/1pUhK0J8O9Nc7dizvxNr0ubRTTJoHbxms/edit)- single and 2-regression models for predicting activity energy expenditure in children and adults wearing an Actical accelerometer on the right hip or non-dominant ankle or wrist
+* [Crouter, 2007](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2007)- a 2-regression model for hip-worn Actical counts in adults
+* [Crouter, 2011](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2011)- an updated 2-regression model for hip-worn Actical counts in adults
+* [Heil, 2006](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Heil2006)- single and 2-regression models for predicting activity energy expenditure in children and adults wearing an Actical accelerometer on the right hip or non-dominant ankle or wrist
