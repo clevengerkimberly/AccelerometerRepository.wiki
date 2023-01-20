@@ -1,4 +1,5 @@
-See the [full list](https://github.com/clevengerkimberly/AccelerometerRepository/wiki/Full-List)
+See the [full list](https://github.com/clevengerkimberly/AccelerometerRepository/wiki/Full-List) of models available in the repository. 
+Unavailable models are listed [here.](https://github.com/clevengerkimberly/AccelerometerRepository/wiki/Not-available)
 
 
 # By Population
