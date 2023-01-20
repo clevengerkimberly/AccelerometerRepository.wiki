@@ -4,7 +4,7 @@ See the [full list](https://github.com/clevengerkimberly/AccelerometerRepository
 # By Population
 |[Preschoolers](https://github.com/clevengerkimberly/AccelerometerRepository/wiki/Preschoolers)|[Children/Adolescents](https://github.com/clevengerkimberly/AccelerometerRepository/wiki/Children-Adolescents)|[Adults](https://github.com/clevengerkimberly/AccelerometerRepository/wiki/Adults)|
 |---|---|---|
-|<img src="https://github.com/clevengerkimberly/AccelerometerRepository/blob/main/phase%20_images/otherpics/preschooler.jpg" width="100" height="100">|<img src="https://github.com/clevengerkimberly/AccelerometerRepository/blob/main/phase%20_images/otherpics/child2.jpg" width="100" height="100">|<img src="https://github.com/clevengerkimberly/AccelerometerRepository/blob/main/phase%20_images/otherpics/adult.jpg" width="100" height="100">|
+|<img src="https://github.com/clevengerkimberly/AccelerometerRepository/blob/main/phase%20_images/otherpics/preschooler.jpg" width="200" height="200">|<img src="https://github.com/clevengerkimberly/AccelerometerRepository/blob/main/phase%20_images/otherpics/child2.jpg" width="200" height="200">|<img src="https://github.com/clevengerkimberly/AccelerometerRepository/blob/main/phase%20_images/otherpics/adult.jpg" width="200" height="200">|
 
 
 [Preschoolers](https://github.com/clevengerkimberly/AccelerometerRepository/wiki/Preschoolers)
