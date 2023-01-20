@@ -3,6 +3,7 @@
 * [Brage, 2003](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Brage2003)- branched and not branched models to predict energy expenditure from hip-worn CSA accelerometer counts/min and/or heart rate in adult males
 * [Brandes, 2012](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Brandes2012)- activity-specific linear regression equations for predicting energy expenditure during walking, cycling, and stair walking in children and adults using acceleration measured by a Dynaport on the lower back
 * [Chuang, 2013](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Chuang2013)- single regression, activity-specific regression, and a mono-exponential equation to predict energy expenditure in adults wearing accelerometers on the wrist and ankle
+* [Clevenger, 2022](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Clevenger2022)- consensus method for time spent in moderate-to-vigorous physical activity using hip-worn ActiGraph data in adults
 * [Crouter, 2006](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2006)- a 2-regression model for hip-worn ActiGraph counts in adults
 * [Crouter, 2007](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2007)- a 2-regression model for hip-worn Actical counts in adults
 * [Crouter, 2010](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2010)- an updated 2-regression model for hip-worn ActiGraph counts in adults
