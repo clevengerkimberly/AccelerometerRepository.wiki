@@ -7,6 +7,7 @@
 * [Brandes, 2012](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Brandes2012)- activity-specific linear regression equations for predicting energy expenditure during walking, cycling, and stair walking in children and adults using acceleration measured by a Dynaport on the lower back
 * [Brønd, 2019](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Br%C3%B8nd2019)- six sets of cut-points for non-proprietary counts from children wearing an ActiGraph on the right hip
 * [Choi, 2010](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Choi2010)- five prediction models for energy expenditure in adolescents using ActiGraph counts from the hip, wrist, or ankle
+* [Clevenger, 2022](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Clevenger2022)- consensus method for time spent in moderate-to-vigorous physical activity using hip-worn ActiGraph data in adults
 * [Crotti, 2020](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crotti2020)- cut-points for Euclidean norm minus one from ActiGraph worn on right hip and each wrist in children
 * [Crouter, 2006](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2006)- a 2-regression model for hip-worn ActiGraph counts in adults
 * [Crouter, 2007](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2007)- a 2-regression model for hip-worn Actical counts in adults
