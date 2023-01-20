@@ -6,6 +6,7 @@
 * [Brage, 2003](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Brage2003)- branched and not branched models to predict energy expenditure from hip-worn CSA accelerometer counts/min and/or heart rate in adult males
 * [Brønd, 2019](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Brønd2019)- six sets of cut-points for non-proprietary counts from children wearing an ActiGraph on the right hip
 * [Choi, 2010](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Choi2010)- five prediction models for energy expenditure in adolescents using ActiGraph counts from the hip, wrist, or ankle
+* [Clevenger, 2022](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Clevenger2022)- consensus method for time spent in moderate-to-vigorous physical activity using hip-worn ActiGraph data in adults
 * [Crotti, 2020](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crotti2020)- cut-points for Euclidean norm minus one from ActiGraph worn on right hip and each wrist in children
 * [Crouter, 2006](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2006)- a 2-regression model for hip-worn ActiGraph counts in adults
 * [Crouter, 2010](https://github.com/clevengerkimberly/AccelerometerRepository/tree/main/Crouter2010)- an updated 2-regression model for hip-worn ActiGraph counts in adults
